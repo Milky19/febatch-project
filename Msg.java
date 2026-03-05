@@ -1,0 +1,5 @@
+public class Msg{
+	public static void main(String[] args){
+		System.out.prinln("Welcome to Git Session:");
+	}
+}
